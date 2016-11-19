@@ -5,3 +5,5 @@ https://itqaservices.wordpress.com/
 and 
 Center of Advancement for software quality.
 https://sites.google.com/site/softwareqaacademy/
+
+To see information about the project please see next page.
